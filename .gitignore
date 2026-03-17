@@ -1,0 +1,7 @@
+# Ignorer les vidéos lourdes
+Resultats/*.mp4
+Resultats/*.mkv
+
+# Ignorer le cache Python
+__pycache__/
+*.pyc
